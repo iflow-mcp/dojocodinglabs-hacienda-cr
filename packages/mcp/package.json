@@ -1,12 +1,12 @@
 {
-  "name": "@dojocoding/hacienda-mcp",
+  "name": "@iflow-mcp/dojocodinglabs-hacienda-cr",
   "version": "0.2.0",
   "description": "MCP Server for Costa Rica electronic invoicing (AI-accessible tools)",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "bin": {
-    "hacienda-mcp": "./dist/cli.js"
+    "iflow-mcp-dojocodinglabs-hacienda-cr": "./dist/cli.js"
   },
   "exports": {
     ".": {

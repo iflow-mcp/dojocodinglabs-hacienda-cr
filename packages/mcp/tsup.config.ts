@@ -15,6 +15,7 @@ export default defineConfig({
     "@modelcontextprotocol/sdk/server/stdio.js",
     "zod",
     "zod/v4",
+    "@dojocoding/hacienda-sdk",
+    "@dojocoding/hacienda-shared",
   ],
-  noExternal: ["@dojocoding/hacienda-sdk", "@dojocoding/hacienda-shared"],
 });
